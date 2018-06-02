@@ -115,3 +115,84 @@ Search for films, creators and users and returns autocomplete entries.
 | --------- | -------- | ----------- |
 | offset | ? | ? |
 | limit | ? | ? |
+
+## Nearest cinemas
+#### GET /cinema/nearest
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| latitude | ? | ? |
+| longitude | ? | ? |
+| film_id | No | ? |
+| only_with_schedule | No | ? |
+| time_range | No | ? |
+
+## Cinemas in town
+#### GET /cinema/towns
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| name | ? | ? |
+| with_cinemas | ? | ? |
+| film_id | ? | ? |
+| only_with_schedule | ? | ? |
+| time_range | ? | ? |
+
+## Get cinema
+#### GET /cinema/:cinema_id
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| No parameters | | |
+
+## Charts
+#### GET /charts/:chart_name
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| :chart_name | No | ? |
+| offset | No | ? |
+| limit | No | ? |
+
+## User
+#### GET /user/:user_id
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| :user_id | Yes | ? |
+
+## User film ratings
+#### GET /user/:user_id/film-ratings
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| :user_id | Yes | ? |
+| offset | ? | ? |
+| limit | ? | ? |
+
+## User film comments
+#### GET /user/:user_id/film-comments
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| :user_id | Yes | ? |
+| offset | ? | ? |
+| limit | ? | ? |
+
+## User sections
+This endpoint is probably for querying favorites movies, shows, actors, etc.
+#### GET /user/:user_id/:fanclub
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| :user_id | Yes | ? |
+| :fanclub | yes | ? |
+
+fanclub can be: fanclub_films, fanclub_series, fanclub_shows, fanclub_actors, fanclub_actresses, fanclub_directors, fanclub_composers, fanclub_screenwriters, fanclub_cinematographers, favorites
+
+## Favorites activity
+#### GET /favorites/activity
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| types | ? | Can be one of or both: film_rating,film_comment |
+| limit | ? | ? |
+| offset | ? | ? |
+
+## Watchlist
+#### GET /watchlist
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| limit | No | ? |
+| offset | No | ? |
