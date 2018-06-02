@@ -1,9 +1,10 @@
 # Enpoints
 WIP
 
-This documents serves as a reference to which endpoints are available, how to use them and what their parameters are.
-Endpoints marked with (*) requires user to authorize first, otherwise the api would return unauthorized error.
-Every endpoint has table which specifies its parameters. Parameters starting with `:` are url parameters and others are query parameters.
+This documents serves as a reference to which endpoints are available, how to use them and what their parameters are.  
+Endpoints marked with (*) requires user to authorize first, otherwise the api would return unauthorized error.  
+Every endpoint has table which specifies its parameters. Parameters starting with `:` are url parameters and others are query parameters.  
+Also every information here can be innacurate before it is tested properly.
 
 ## Get user identity (*)  
 Get logged in user identity, which contains user info, avatar and some additional info.  
@@ -39,4 +40,78 @@ Search for films, creators and users and returns autocomplete entries.
 | `:type` | Yes | Can be one of `films`, `creators`, `users`. Specifies which type to query autocomplete for. |
 | `q` | Yes | The query to search for. |
 
+## Films from creator
+#### GET /creator/:creator_id/films
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| return | ? | ? |
 
+## Videos from creator
+#### GET /creator/:creator_id/videos
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| offset | ? | ? |
+| limit | ? | ? |
+
+## Photos from creator
+#### GET /creator/:creator_id/photos
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| offset | ? | ? |
+| limit | ? | ? |
+
+## Film
+#### GET /film/:film_id
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| offset | ? | ? |
+| limit | ? | ? |
+
+## Photos from film
+#### GET /film/:film_id/photos
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| offset | ? | ? |
+| limit | ? | ? |
+
+## Videos from film
+#### GET /film/:film_id/videos
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| offset | ? | ? |
+| limit | ? | ? |
+
+## Comments from film
+#### GET /film/:film_id/comments
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| offset | ? | ? |
+| limit | ? | ? |
+
+## Trivia from film
+#### GET /film/:film_id/trivia
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| offset | ? | ? |
+| limit | ? | ? |
+
+## Creators from film
+#### GET /film/:film_id/creators
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| offset | ? | ? |
+| limit | ? | ? |
+
+## My rating for film (*)
+#### GET /film/:film_id/my-ratings
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| offset | ? | ? |
+| limit | ? | ? |
+
+## My comment for film (*)
+#### GET /film/:film_id/my-comment
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| offset | ? | ? |
+| limit | ? | ? |
