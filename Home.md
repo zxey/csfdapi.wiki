@@ -24,9 +24,10 @@ Lists data that is display on home screen of application, this includes selectio
 
 ## Search films, creators and users
 Searches for films, creators and users with given query.
-#### `GET /search`
+#### `GET /search/:type`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
+| `:type` | No | Specifies which type to search for, if not specified, it searches for all of them. Can be one of `films`, `creators`, `users`|
 | `q` | Yes | Specifies the search term to search form |
 | `limit` | No | Limits the number of entries in films, creators and users |
 
