@@ -11,10 +11,35 @@ List of all endpoints:
 `GET /home`  
 `GET /search/:type`  
 `GET /autocomplete/:type`  
-`GET /creator/:creator_id`
-`GET /creator/:creator_id/films`
-`GET /creator/:creator_id/videos`
-`GET /creator/:creator_id/photos`
-
-
-
+`GET /creator/:creator_id`  
+`GET /creator/:creator_id/films`  
+`GET /creator/:creator_id/videos`  
+`GET /creator/:creator_id/photos`  
+`GET /film/:film_id`
+`GET /film/:film_id/photos`
+`GET /film/:film_id/videos`
+`GET /film/:film_id/comments`
+`GET /film/:film_id/trivia`
+`GET /film/:film_id/creators`
+`GET /film/:film_id/my-ratings`
+`GET /film/:film_id/my-comment`
+`GET /cinema/nearest`
+`GET /cinema/towns`
+`GET /cinema/:cinema_id`
+`GET /cinema/favorites`
+`GET /charts/:chart_name`
+`GET /user/:user_id`
+`GET /user/:user_id/film-ratings`
+`GET /user/:user_id/film-comments`
+`GET /user/:user_id/:fanclub`
+`GET /user/:some_id/favorites-add`
+`GET /user/:some_id/favorites-remove`
+`GET /watchlist`
+`GET /tv/tips`
+`GET /tv/schedule`
+`GET /tv/stations`
+`GET /tv/stations`
+`GET /ad/banner`
+`GET /ad/ad-mob`
+`GET /ad/splash`
+`GET /ad/bottom`
