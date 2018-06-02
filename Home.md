@@ -196,3 +196,151 @@ fanclub can be: fanclub_films, fanclub_series, fanclub_shows, fanclub_actors, fa
 | --------- | -------- | ----------- |
 | limit | No | ? |
 | offset | No | ? |
+
+## Watchlist with film id
+Probably used to PUT film to watchlist, leaving as GET for now...
+#### GET /watchlist
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| film_id | ? | ? |
+
+## Tv tips
+#### GET /tv/tips
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| limit | ? | ? |
+| offset | ? | ? |
+| date | ? | ? |
+| orderBy | ? | ? |
+
+## Tv schedule
+#### GET /tv/schedule
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| limit | ? | ? |
+| offset | ? | ? |
+| date | ? | ? |
+| stations | No | ? |
+
+## Tv stations
+#### GET /tv/stations
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| No parameters | | |
+
+## Ad banner
+#### GET /ad/banner
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| width | ? | ? |
+| height | ? | ? |
+| section | ? | ? |
+| parameters | No | key-value parameters |
+
+## Releases
+#### GET /release/:release_type
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| date | ? | date in yyyy-MM-dd format |
+
+:release_type is probably dvd or bluray (need to find out correct strings)
+
+## Cinema favorites
+#### GET /cinema/favorites
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| film_id | No | ? |
+| only_with_schedule | No | ? |
+| time_range | No | ? |
+| cinema_id | No | ? |
+
+## Video types
+#### GET /video/types
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| type | No | ? |
+| offset | ? | ? |
+| limit | ? | ? |
+
+## Admob ad
+#### GET /ad/ad-mob
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| No parameters | | |
+
+## Splash ad
+#### GET /ad/splash
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| width | ? | ? |
+| height | ? | ? |
+
+## Bottom ad
+#### GET /ad/bottom
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| width | ? | ? |
+| height | ? | ? |
+| section | ? | ? |
+| parameters | No | key-value parameters |
+
+## Messages
+#### GET /messages
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| limit | ? | ? |
+| offset | ? | ? |
+
+## Thread messages
+#### GET /messages/thread
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| user_id | ? | ? |
+| limit | ? | ? |
+| offset | ? | ? |
+
+## Delete messages from user
+#### GET /messages/delete
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| user_id | ? Probably | comma separated list without spaces |
+
+## Delete messages by id
+#### GET /messages/delete
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| message_id | ? Probably | comma separated list without spaces |
+
+## Unread threads
+#### GET /messages/unread-threads
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| No parameters | | |
+
+## Favorites add
+#### GET /user/:some_id/favorites-add
+is :some_id user id or some other id like film or creator?
+
+## Favorites remote
+#### GET /user/:some_id/favorites-add
+is :some_id user id or some other id like film or creator?
+
+## Film episodes
+#### GET /film/:film_id/episodes
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| :film_id | Yes | ? |
+
+## Messages send
+#### GET /messages/send
+This is probably sent messages.
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| No parameters | | |
+
+## Messages contacts
+#### GET /messages/contacts
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| No parameters | | |
+
