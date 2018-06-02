@@ -8,8 +8,8 @@ Also every information here can be innacurate before it is tested properly.
 Checked items are documented.
 
 List of all endpoints:  
-- [x] [`GET /indentity`](01.-identity)  
-- [x] [`GET /home`](02.-home)  
+- [x] [`GET /indentity`](01.-identity#get-identity)  
+- [x] [`GET /home`](02.-home#get-home)  
 - [x] [`GET /search/:type`]()  
 - [ ] [`GET /autocomplete/:type`]()  
 - [ ] [`GET /creator/:creator_id`]()  
