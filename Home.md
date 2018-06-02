@@ -41,83 +41,83 @@ Search for films, creators and users and returns autocomplete entries.
 | `q` | Yes | The query to search for. |
 
 ## Films from creator
-#### GET /creator/:creator_id/films
+#### `GET /creator/:creator_id/films`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | return | ? | ? |
 
 ## Videos from creator
-#### GET /creator/:creator_id/videos
+#### `GET /creator/:creator_id/videos`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | offset | ? | ? |
 | limit | ? | ? |
 
 ## Photos from creator
-#### GET /creator/:creator_id/photos
+#### `GET /creator/:creator_id/photos`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | offset | ? | ? |
 | limit | ? | ? |
 
 ## Film
-#### GET /film/:film_id
+#### `GET /film/:film_id`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | offset | ? | ? |
 | limit | ? | ? |
 
 ## Photos from film
-#### GET /film/:film_id/photos
+#### `GET /film/:film_id/photos`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | offset | ? | ? |
 | limit | ? | ? |
 
 ## Videos from film
-#### GET /film/:film_id/videos
+#### `GET /film/:film_id/videos`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | offset | ? | ? |
 | limit | ? | ? |
 
 ## Comments from film
-#### GET /film/:film_id/comments
+#### `GET /film/:film_id/comments`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | offset | ? | ? |
 | limit | ? | ? |
 
 ## Trivia from film
-#### GET /film/:film_id/trivia
+#### `GET /film/:film_id/trivia`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | offset | ? | ? |
 | limit | ? | ? |
 
 ## Creators from film
-#### GET /film/:film_id/creators
+#### `GET /film/:film_id/creators`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | offset | ? | ? |
 | limit | ? | ? |
 
 ## My rating for film (*)
-#### GET /film/:film_id/my-ratings
+#### `GET /film/:film_id/my-ratings`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | offset | ? | ? |
 | limit | ? | ? |
 
 ## My comment for film (*)
-#### GET /film/:film_id/my-comment
+#### `GET /film/:film_id/my-comment`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | offset | ? | ? |
 | limit | ? | ? |
 
 ## Nearest cinemas
-#### GET /cinema/nearest
+#### `GET /cinema/nearest`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | latitude | ? | ? |
@@ -127,7 +127,7 @@ Search for films, creators and users and returns autocomplete entries.
 | time_range | No | ? |
 
 ## Cinemas in town
-#### GET /cinema/towns
+#### `GET /cinema/towns`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | name | ? | ? |
@@ -137,13 +137,13 @@ Search for films, creators and users and returns autocomplete entries.
 | time_range | ? | ? |
 
 ## Get cinema
-#### GET /cinema/:cinema_id
+#### `GET /cinema/:cinema_id`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | No parameters | | |
 
 ## Charts
-#### GET /charts/:chart_name
+#### `GET /charts/:chart_name`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | :chart_name | No | ? |
@@ -151,13 +151,13 @@ Search for films, creators and users and returns autocomplete entries.
 | limit | No | ? |
 
 ## User
-#### GET /user/:user_id
+#### `GET /user/:user_id`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | :user_id | Yes | ? |
 
 ## User film ratings
-#### GET /user/:user_id/film-ratings
+#### `GET /user/:user_id/film-ratings`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | :user_id | Yes | ? |
@@ -165,7 +165,7 @@ Search for films, creators and users and returns autocomplete entries.
 | limit | ? | ? |
 
 ## User film comments
-#### GET /user/:user_id/film-comments
+#### `GET /user/:user_id/film-comments`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | :user_id | Yes | ? |
@@ -174,7 +174,7 @@ Search for films, creators and users and returns autocomplete entries.
 
 ## User sections
 This endpoint is probably for querying favorites movies, shows, actors, etc.
-#### GET /user/:user_id/:fanclub
+#### `GET /user/:user_id/:fanclub`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | :user_id | Yes | ? |
@@ -183,7 +183,7 @@ This endpoint is probably for querying favorites movies, shows, actors, etc.
 fanclub can be: fanclub_films, fanclub_series, fanclub_shows, fanclub_actors, fanclub_actresses, fanclub_directors, fanclub_composers, fanclub_screenwriters, fanclub_cinematographers, favorites
 
 ## Favorites activity
-#### GET /favorites/activity
+#### `GET /favorites/activity`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | types | ? | Can be one of or both: film_rating,film_comment |
@@ -191,21 +191,21 @@ fanclub can be: fanclub_films, fanclub_series, fanclub_shows, fanclub_actors, fa
 | offset | ? | ? |
 
 ## Watchlist
-#### GET /watchlist
+#### `GET /watchlist`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | limit | No | ? |
 | offset | No | ? |
 
 ## Watchlist with film id
-Probably used to PUT film to watchlist, leaving as GET for now...
-#### GET /watchlist
+Probably used to PUT film to watchlist, leaving as `GET for now...`
+#### `GET /watchlist`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | film_id | ? | ? |
 
 ## Tv tips
-#### GET /tv/tips
+#### `GET /tv/tips`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | limit | ? | ? |
@@ -214,7 +214,7 @@ Probably used to PUT film to watchlist, leaving as GET for now...
 | orderBy | ? | ? |
 
 ## Tv schedule
-#### GET /tv/schedule
+#### `GET /tv/schedule`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | limit | ? | ? |
@@ -223,13 +223,13 @@ Probably used to PUT film to watchlist, leaving as GET for now...
 | stations | No | ? |
 
 ## Tv stations
-#### GET /tv/stations
+#### `GET /tv/stations`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | No parameters | | |
 
 ## Ad banner
-#### GET /ad/banner
+#### `GET /ad/banner`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | width | ? | ? |
@@ -238,7 +238,7 @@ Probably used to PUT film to watchlist, leaving as GET for now...
 | parameters | No | key-value parameters |
 
 ## Releases
-#### GET /release/:release_type
+#### `GET /release/:release_type`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | date | ? | date in yyyy-MM-dd format |
@@ -246,7 +246,7 @@ Probably used to PUT film to watchlist, leaving as GET for now...
 :release_type is probably dvd or bluray (need to find out correct strings)
 
 ## Cinema favorites
-#### GET /cinema/favorites
+#### `GET /cinema/favorites`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | film_id | No | ? |
@@ -255,7 +255,7 @@ Probably used to PUT film to watchlist, leaving as GET for now...
 | cinema_id | No | ? |
 
 ## Video types
-#### GET /video/types
+#### `GET /video/types`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | type | No | ? |
@@ -263,20 +263,20 @@ Probably used to PUT film to watchlist, leaving as GET for now...
 | limit | ? | ? |
 
 ## Admob ad
-#### GET /ad/ad-mob
+#### `GET /ad/ad-mob`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | No parameters | | |
 
 ## Splash ad
-#### GET /ad/splash
+#### `GET /ad/splash`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | width | ? | ? |
 | height | ? | ? |
 
 ## Bottom ad
-#### GET /ad/bottom
+#### `GET /ad/bottom`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | width | ? | ? |
@@ -285,14 +285,14 @@ Probably used to PUT film to watchlist, leaving as GET for now...
 | parameters | No | key-value parameters |
 
 ## Messages
-#### GET /messages
+#### `GET /messages`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | limit | ? | ? |
 | offset | ? | ? |
 
 ## Thread messages
-#### GET /messages/thread
+#### `GET /messages/thread`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | user_id | ? | ? |
@@ -300,46 +300,46 @@ Probably used to PUT film to watchlist, leaving as GET for now...
 | offset | ? | ? |
 
 ## Delete messages from user
-#### GET /messages/delete
+#### `GET /messages/delete`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | user_id | ? Probably | comma separated list without spaces |
 
 ## Delete messages by id
-#### GET /messages/delete
+#### `GET /messages/delete`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | message_id | ? Probably | comma separated list without spaces |
 
 ## Unread threads
-#### GET /messages/unread-threads
+#### `GET /messages/unread-threads`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | No parameters | | |
 
 ## Favorites add
-#### GET /user/:some_id/favorites-add
+#### `GET /user/:some_id/favorites-add`
 is :some_id user id or some other id like film or creator?
 
 ## Favorites remote
-#### GET /user/:some_id/favorites-add
+#### `GET /user/:some_id/favorites-add`
 is :some_id user id or some other id like film or creator?
 
 ## Film episodes
-#### GET /film/:film_id/episodes
+#### `GET /film/:film_id/episodes`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | :film_id | Yes | ? |
 
 ## Messages send
-#### GET /messages/send
+#### `GET /messages/send`
 This is probably sent messages.
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | No parameters | | |
 
 ## Messages contacts
-#### GET /messages/contacts
+#### `GET /messages/contacts`
 | Parameter | Required | Description |
 | --------- | -------- | ----------- |
 | No parameters | | |
