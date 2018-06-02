@@ -23,6 +23,7 @@ List of all endpoints:
 `GET /film/:film_id/creators`  
 `GET /film/:film_id/my-ratings`  
 `GET /film/:film_id/my-comment`  
+`GET /film/:film_id/episodes`  
 `GET /cinema/nearest`  
 `GET /cinema/towns`  
 `GET /cinema/:cinema_id`  
@@ -51,5 +52,4 @@ List of all endpoints:
 `GET /messages/send`  
 `GET /messages/contacts`  
 `GET /video/types`  
-`GET /film/:film_id/episodes`  
 `GET /release/:release_type`  
