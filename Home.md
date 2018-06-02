@@ -40,6 +40,12 @@ Search for films, creators and users and returns autocomplete entries.
 | `:type` | Yes | Can be one of `films`, `creators`, `users`. Specifies which type to query autocomplete for. |
 | `q` | Yes | The query to search for. |
 
+## Creator
+#### `GET /creator/:creator_id`
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| No parameters | | |
+
 ## Films from creator
 #### `GET /creator/:creator_id/films`
 | Parameter | Required | Description |
