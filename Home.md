@@ -8,7 +8,7 @@ Also every information here can be innacurate before it is tested properly.
 Checked items are documented.
 
 List of all endpoints:  
-- [x] `GET /indentity`  
+- [x] [`GET /indentity`](www.google.com)  
 - [x] `GET /home`  
 - [x] `GET /search/:type`  
 - [ ] `GET /autocomplete/:type`  
