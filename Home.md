@@ -3,6 +3,7 @@ WIP
 
 This documents serves as a reference to which endpoints are available, how to use them and what their parameters are.
 Endpoints marked with (*) requires user to authorize first, otherwise the api would return unauthorized error.
+Every endpoint has table which specifies its parameters. Parameters starting with `:` are url parameters and others are query parameters.
 
 ## Get user identity (*)  
 Get logged in user identity, which contains user info, avatar and some additional info.  
@@ -28,4 +29,13 @@ Searches for films, creators and users with given query.
 | --------- | -------- | ----------- |
 | `q` | Yes | Specifies the search term to search form |
 | `limit` | No | Limits the number of entries in films, creators and users |
+
+## Search autocomplete
+Search for films, creators and users and returns autocomplete entries.
+#### `GET /autocomplete/:type`
+| Parameter | Required | Description |
+| --------- | -------- | ----------- |
+| `:type` | Yes | Can be one of `films`, `creators`, `users`. Specifies which type to query autocomplete for. |
+| `q` | Yes | The query to search for. |
+
 
