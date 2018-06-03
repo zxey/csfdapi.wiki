@@ -5,7 +5,7 @@ This documents serves as a reference to which endpoints are available, how to us
 Endpoints marked with (*) requires user to authorize first, otherwise the api would return unauthorized error.  
 Every endpoint has table which specifies its parameters. Parameters starting with `:` are url parameters and others are query parameters.  
 Also every information here can be innacurate before it is tested properly.  
-Checked items are documented.
+Checked items are documented and/or implemented.
 
 List of all endpoints:  
 - [x] [`GET /indentity`](01.-identity#get-identity)  
