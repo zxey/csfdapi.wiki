@@ -1,3 +1,6 @@
+##### THIS IS OUTDATED, GO [HERE](https://github.com/zxey/csfdapi-spec) FOR CSFDAPI SPECIFICATION
+
+
 # Enpoints
 WIP
 
