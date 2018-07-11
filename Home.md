@@ -1,5 +1,5 @@
 # THIS IS OUTDATED, GO [HERE](https://github.com/zxey/csfdapi-spec) FOR CSFDAPI SPECIFICATION
-
+I left this here for reference, all endpoints are being documented in csfdapi-spec repo as OpenAPI spec
 
 # Enpoints
 WIP
